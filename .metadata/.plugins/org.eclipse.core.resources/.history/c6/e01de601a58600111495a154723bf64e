@@ -1,0 +1,10 @@
+package com.sinenhlanhla.practice;
+
+public class Car implements Comparable<Car>{
+    private String name;
+    private int id = 3;
+    private double salary;
+    public int compareTo(Car obj) {
+    	return id - obj.id;
+    }
+}

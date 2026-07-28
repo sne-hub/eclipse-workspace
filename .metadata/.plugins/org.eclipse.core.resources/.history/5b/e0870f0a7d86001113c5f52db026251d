@@ -1,0 +1,19 @@
+package com.sinenhlanhla.practice;
+
+public class Main {
+	public static void main(String[] args) {
+//		int number1 = 1;
+//		int number2 =1;
+//		String address = "ATBDKJNDKNDS";
+		
+//	System.out.println(number1 == number2);
+	Employee e1 = new Employee("Sne",10,2000);
+	Employee e2 = new Employee("Sne",10,2000);
+//	System.out.println(e1.equals(e2));
+		
+	}
+
+	
+		
+
+}

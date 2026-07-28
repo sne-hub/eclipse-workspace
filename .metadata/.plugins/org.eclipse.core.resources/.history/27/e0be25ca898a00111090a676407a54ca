@@ -1,0 +1,9 @@
+package JavaDS;
+import java.util.LinkedList;
+
+public class LinkedLists {
+	public void linkedListsFunction() {
+		LinkedList<String> linkedNames = new LinkedList<>();
+	}
+
+}

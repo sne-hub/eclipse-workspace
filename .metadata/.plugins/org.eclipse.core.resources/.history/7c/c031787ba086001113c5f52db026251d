@@ -1,0 +1,5 @@
+package com.sinenhlanhla.practice;
+
+public class Car extends Employee {
+
+}

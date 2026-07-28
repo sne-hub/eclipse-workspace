@@ -1,0 +1,10 @@
+package JavaDS;
+
+public class Main {
+	public static void main(String[] args) {
+		Arrays arrays = new Arrays();
+		System.out.println(arrays);
+
+	}
+
+}
